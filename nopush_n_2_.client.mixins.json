@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "nopush.n2.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["EntityMixin", "ClientPlayerEntityMixin", "EnderPearlEntityMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
